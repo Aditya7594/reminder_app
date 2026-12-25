@@ -1,16 +1,25 @@
-# reminder_app
+# Reminder App
 
-A new Flutter project.
+A Flutter app for scheduling reminders as local notifications.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Choose a day, time and activity
+- Schedules a local notification
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, Dart, flutter_local_notifications, timezone
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+```bash
+git clone https://github.com/Aditya7594/reminder_app.git
+cd reminder_app
+flutter pub get
+flutter run
+```
+
+---
+
+Built by [Aditya Nayak](https://github.com/Aditya7594)
